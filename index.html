@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Lam Hoang Chuong</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -162,6 +168,11 @@ h2 small { font-family: var(--mono); font-weight: 400; letter-spacing: 0; text-t
 }
 .group-label:first-child { margin-top: 0; }
 .pub .tr { font-size: 15px; color: var(--ink-soft); }
+.badge {
+  font-family: var(--sans); font-size: 11.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-wash); border-radius: 4px; padding: 2px 8px;
+  vertical-align: 2px; white-space: nowrap; margin-left: 4px;
+}
 .empty { margin: 0; padding: 18px 0; color: var(--ink-soft); font-style: italic; }
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; }
 .pub {
@@ -236,6 +247,8 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
+</head>
+<body>
 
 <header class="hero">
   <canvas id="walk" aria-hidden="true"></canvas>
@@ -328,7 +341,8 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
       <h2 data-i18n="h_employment">Employment</h2>
       <ol class="rows">
         <li class="row"><div class="when">12/2025 – <span data-i18n="present">present</span></div><div class="what"><h3><span data-i18n="principal">Principal Lecturer</span> <span class="now" data-i18n="current">Current</span></h3><p data-i18n="emp1">Faculty of Mathematics, College of Natural Sciences, Can Tho University, Vietnam</p></div></li>
-        <li class="row"><div class="when">09/2006 – 11/2025</div><div class="what"><h3 data-i18n="lecturer">Lecturer</h3><p data-i18n="emp2">Department of Mathematics, College of Natural Sciences, Can Tho University, Vietnam</p></div></li>
+        <li class="row"><div class="when">04/2018 – 11/2025</div><div class="what"><h3 data-i18n="senior">Senior Lecturer</h3><p data-i18n="emp2">Department of Mathematics, College of Natural Sciences, Can Tho University, Vietnam</p></div></li>
+        <li class="row"><div class="when">09/2006 – 03/2018</div><div class="what"><h3 data-i18n="lecturer">Lecturer</h3><p data-i18n="emp2">Department of Mathematics, College of Natural Sciences, Can Tho University, Vietnam</p></div></li>
         <li class="row"><div class="when">11/2013 – 04/2014</div><div class="what"><h3 data-i18n="postdoc">Postdoctoral Researcher</h3><p data-i18n="emp3">University of Bretagne Occidentale (UBO), Brest, France</p><p class="thesis"><span class="lbl" data-i18n="sup">Supervisor</span>Jean-Marc Derrien</p></div></li>
         <li class="row"><div class="when">11/2012 – 10/2013</div><div class="what"><h3 data-i18n="postdoc">Postdoctoral Researcher</h3><p data-i18n="emp4">Ben-Gurion University of the Negev, Beersheva, Israel</p><p class="thesis"><span class="lbl" data-i18n="sups">Supervisors</span>Michael Lin, Guy Cohen</p></div></li>
       </ol>
@@ -396,11 +410,9 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
 const PREPRINTS = [
   { a: "Q. V. Bui, T. N. Pham, T. H. Trang, and H. C. Lam", t: "Asymptotic normality of solutions to stochastic differential equations and numerical simulations", tt: "Accepted in CTU Journal of Science", link: "", y: 2026 },
   { a: "H. C. Lam, T. X. D. Nguyen, and Q. V. Bui", t: "Asymptotic behavior of period-3 random walks under external force", tt: "Accepted in CTU Journal of Science", link: "", y: 2026 },
-  { a: "H. C. Lam", t: "Limit theorems for random walks with parity-dependent transitions", tt: "", link: "", y: 2026 },
-  { a: "H. C. Lam", t: "Limit theorems for bilateral birth-death processes with reciprocal transition rates", tt: "", link: "", y: 2026 },
-  { a: "H. C. Lam", t: "Asymptotic behavior for one-dimensional random walks under localized external forces", tt: "", link: "", y: 2026 },
-  { a: "H. C. Lam", t: "Fluctuations of a class of one-dimensional diffusions with drift: central limit theorems via the Poisson equation and the method of moments", tt: "", link: "", y: 2026 },
-  { a: "H. C. Lam", t: "Higher-order moments and limit laws for diffusions in ℝ with an asymptotically constant force", tt: "", link: "", y: 2026 },
+  { a: "H. C. Lam and Q. V. Bui", t: "Convergence of moments of solutions to stochastic differential equations under the influence of external forces", tt: "Accepted in Dong Thap University Journal of Science", link: "", y: 2026 },
+  { a: "H. C. Lam", t: "On the convergence of nearest neighbour random walks in two-dimensional space", tt: "", link: "", y: 2026 },
+  { a: "H. C. Lam", t: "Interfaces versus point defects: random walks on ℤ² under localized external forces", tt: "", link: "", y: 2026 },
 ];
 
 /* ======================== SÁCH VÀ GIÁO TRÌNH ========================
@@ -473,6 +485,11 @@ let LANG = "en";
 const t = k => T[LANG][k] ?? T.en[k] ?? k;
 
 const PUBS = [
+  {g:"intl", a:"H. C. Lam", t:"Limit theorems for random walks with parity-dependent transitions", st:"Submitted", y:2026},
+  {g:"intl", a:"H. C. Lam", t:"Limit theorems for bilateral birth-death processes with reciprocal transition rates", st:"Submitted", y:2026},
+  {g:"intl", a:"H. C. Lam", t:"Asymptotic behavior for one-dimensional random walks under localized external forces", st:"Submitted", y:2026},
+  {g:"intl", a:"H. C. Lam", t:"Fluctuations of a class of one-dimensional diffusions with drift: central limit theorems via the Poisson equation and the method of moments", st:"Submitted", y:2026},
+  {g:"intl", a:"H. C. Lam", t:"Higher-order moments and limit laws for diffusions in ℝ with an asymptotically constant force", st:"Submitted", y:2026},
   {g:"intl", a:"H. C. Lam and H. N. Le", t:"Limit of higher-order moments for a class of diffusions in ℝ", j:"Stochastics", v:"vol. 98(7), pp. 1034–1049", y:2026},
   {g:"intl", a:"T. B. B. Duong and H. C. Lam", t:"On convergence of random walks in one-dimensional space", j:"Acta Mathematica Hungarica", v:"vol. 175, pp. 174–184", y:2025},
   {g:"intl", a:"H. C. Lam", t:"Weak convergence for Markov processes on discrete state space", j:"Markov Processes and Related Fields", v:"vol. 30(4), pp. 587–598", y:2024},
@@ -506,12 +523,12 @@ let FILTER = "all";
 function pubItem(p) {
   const meta = p.g === "pre"
     ? `${esc(p.tt || "")}${p.link && /^https?:\/\//.test(p.link) ? ` · <a href="${esc(p.link)}" target="_blank" rel="noopener">${t("view")}</a>` : ""}`
-    : `<em>${esc(p.j)}</em>, ${esc(p.v)}`;
+    : p.st ? "" : `<em>${esc(p.j)}</em>, ${esc(p.v)}`;
   return `
       <li class="pub" lang="en">
         <span class="num">[${p.n}]</span>
         <div>
-          <p class="t">${esc(p.t)}</p>
+          <p class="t">${esc(p.t)}${p.st ? ` <span class="badge">${esc(p.st)}</span>` : ""}</p>
           <p class="a">${esc(p.a).replace("H. C. Lam", "<b>H. C. Lam</b>")}</p>
           ${meta ? `<p class="j">${meta}</p>` : ""}
         </div>
@@ -622,3 +639,6 @@ let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(dra
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", draw);
 new MutationObserver(m => { if (m.some(x => x.attributeName === "data-theme")) draw(); }).observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
 </script>
+
+</body>
+</html>
