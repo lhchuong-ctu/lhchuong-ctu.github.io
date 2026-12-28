@@ -297,7 +297,7 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
   <main>
     <section id="research">
       <h2 data-i18n="h_research">Research interests</h2>
-      <p class="lede" data-i18n="lede">I work on limit theorems for stochastic processes: laws of large numbers, central limit theorems and their rates of convergence, with a focus on random walks in random environments, Markov processes and one-dimensional diffusions.</p>
+      <p class="lede" data-i18n="lede">I work on limit theorems for stochastic processes: laws of large numbers, central limit theorems and their rates of convergence, with a focus on random walks in random environments, Markov processes and diffusion processes.</p>
       <p class="lede2" data-i18n="lede2">Alongside this, I also work on statistics, on numerical analysis and simulation of stochastic models, and on machine learning.</p>
       <ul class="tags">
         <li data-i18n="tag1">Functional analysis</li>
@@ -408,9 +408,6 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
    { a: "H. C. Lam and H. N. Le", t: "Tên bài báo", tt: "Submitted", link: "", y: 2026 },
 ====================================================================== */
 const PREPRINTS = [
-  { a: "Q. V. Bui, T. N. Pham, T. H. Trang, and H. C. Lam", t: "Asymptotic normality of solutions to stochastic differential equations and numerical simulations", tt: "Accepted in CTU Journal of Science", link: "", y: 2026 },
-  { a: "H. C. Lam, T. X. D. Nguyen, and Q. V. Bui", t: "Asymptotic behavior of period-3 random walks under external force", tt: "Accepted in CTU Journal of Science", link: "", y: 2026 },
-  { a: "H. C. Lam and Q. V. Bui", t: "Convergence of moments of solutions to stochastic differential equations under the influence of external forces", tt: "Accepted in Dong Thap University Journal of Science", link: "", y: 2026 },
   { a: "H. C. Lam", t: "On the convergence of nearest neighbour random walks in two-dimensional space", tt: "", link: "", y: 2026 },
   { a: "H. C. Lam", t: "Interfaces versus point defects: random walks on ℤ² under localized external forces", tt: "", link: "", y: 2026 },
 ];
@@ -432,7 +429,9 @@ const COURSES = [
   { ma: "", vi: "Lý thuyết xác suất", en: "Probability Theory", hk: "", tailieu: "https://drive.google.com/drive/folders/1lcMzORy13qlDBChxicqXNea9hw3_5gte?usp=sharing", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
   { ma: "", vi: "Xác suất nâng cao", en: "Advanced Probability", hk: "", tailieu: "https://drive.google.com/drive/folders/1zuQuUYNu4OiCvdN_RPoe4CmI2A35L3_p?usp=sharing", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
   { ma: "", vi: "Các định lý giới hạn", en: "Limit Theorems", hk: "", tailieu: "https://drive.google.com/drive/folders/1ROqvcIHHxGGmVb5UtgPiOeTCBf-DC3Mw?usp=sharing", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
+  { ma: "", vi: "Vi tích phân", en: "Calculus", hk: "", tailieu: "", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
   { ma: "", vi: "Vi tích phân A1", en: "Calculus A1", hk: "", tailieu: "https://drive.google.com/drive/folders/1OzS-E5uD_murOyFbJrY2yv3WUvmsgf0r?usp=sharing", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
+  { ma: "", vi: "Mô hình xác suất và ứng dụng", en: "Probability Models and Applications", hk: "", tailieu: "", diem: "https://script.google.com/macros/s/AKfycbxtJTxzcSm2DQdQIavQayfYmEnv1Kh3QSuP4185kP-z6o7W3DxHyocbxHpPUEWefFJkmw/exec" },
 ];
 /* ============================================================== */
 
@@ -448,7 +447,7 @@ const T = {
     copy: "Sao chép", copied: "Đã sao chép", selected: "Đã chọn",
     nav_research: "Nghiên cứu", nav_teaching: "Giảng dạy", nav_supervision: "Hướng dẫn", nav_employment: "Công tác", nav_education: "Học vấn", nav_publications: "Công bố", nav_skills: "Kỹ năng", nav_books: "Sách",
     h_research: "Hướng nghiên cứu",
-    lede: "Tôi nghiên cứu các định lý giới hạn cho quá trình ngẫu nhiên: luật số lớn, định lý giới hạn trung tâm và tốc độ hội tụ, tập trung vào bước ngẫu nhiên trong môi trường ngẫu nhiên, quá trình Markov và quá trình khuếch tán một chiều.",
+    lede: "Tôi nghiên cứu các định lý giới hạn cho quá trình ngẫu nhiên: luật số lớn, định lý giới hạn trung tâm và tốc độ hội tụ, tập trung vào bước ngẫu nhiên trong môi trường ngẫu nhiên, quá trình Markov và quá trình khuếch tán.",
     lede2: "Bên cạnh đó, tôi cũng nghiên cứu thống kê, giải tích số và mô phỏng các mô hình ngẫu nhiên, cùng với máy học.",
     tag1: "Giải tích hàm", tag2: "Lý thuyết toán tử", tag3: "Lý thuyết ergodic", tag4: "Định lý giới hạn",
     tag5: "Bước ngẫu nhiên trong môi trường ngẫu nhiên", tag6: "Quá trình Markov", tag7: "Quá trình khuếch tán", tag8: "Phương trình vi phân ngẫu nhiên", tag9: "Thống kê", tag10: "Giải tích số", tag11: "Mô phỏng", tag12: "Máy học",
@@ -495,6 +494,11 @@ const PUBS = [
   {g:"intl", a:"H. C. Lam", t:"Weak convergence for Markov processes on discrete state space", j:"Markov Processes and Related Fields", v:"vol. 30(4), pp. 587–598", y:2024},
   {g:"intl", a:"H. C. Lam and J. Depauw", t:"Einstein relation for reversible random walks in random environment on ℤ", j:"Stochastic Processes and their Applications", v:"vol. 126, pp. 983–996", y:2016},
   {g:"intl", a:"H. C. Lam", t:"A quenched central limit theorem for reversible random walks in a random environment on ℤ", j:"Journal of Applied Probability", v:"vol. 51, pp. 1051–1064", y:2014},
+  {g:"natl", a:"Q. V. Bui, T. N. Pham, T. H. Trang, and H. C. Lam", t:"Asymptotic normality of solutions to stochastic differential equations and numerical simulations", j:"CTU Journal of Science", st:"Accepted", y:2026},
+  {g:"natl", a:"H. C. Lam, T. X. D. Nguyen, and Q. V. Bui", t:"Asymptotic behavior of period-3 random walks under external force", j:"CTU Journal of Science", st:"Accepted", y:2026},
+  {g:"natl", a:"H. D. Bui, D. Q. Huynh, Q. V. Bui, and H. C. Lam", t:"Strong law of large numbers for solutions of stochastic differential equations under external forces", j:"CTU Journal of Science", st:"Accepted", y:2026},
+  {g:"natl", a:"H. C. Lam and Q. V. Bui", t:"Convergence of moments of solutions to stochastic differential equations under the influence of external forces", j:"Dong Thap University Journal of Science", st:"Accepted", y:2026},
+  {g:"natl", a:"H. C. Lam, V. T. Nguyen, Q. H. Le, H. B. H. Tran, T. T. N. Nguyen, and T. H. Trang", t:"Limits of higher-order moments for Markov processes in one-dimensional space", j:"Dong Thap University Journal of Science", st:"Accepted", y:2026},
   {g:"natl", a:"Q. V. Bui and H. C. Lam", t:"Approximation of functions using the fuzzy integral transforms with multiplication operator", j:"CTU Journal of Science", v:"vol. 62(4), pp. 178–192", y:2026},
   {g:"natl", a:"H. T. K. Le, D. A. Le, G. K. Pham, H. G. Nguyen, T. H. M. Bui, H. C. Lam, and H. N. Le", t:"Numerical results for Green’s functions of one- and two-dimensional simple random walks", j:"CTU Journal of Science", v:"vol. 62(4), pp. 157–161", y:2026},
   {g:"natl", a:"H. N. Trinh and H. C. Lam", t:"The double profit model: The law of large numbers and higher-order moments", j:"CTU Journal of Science", v:"vol. 62(KHTN), pp. 93–99", y:2026},
@@ -523,7 +527,7 @@ let FILTER = "all";
 function pubItem(p) {
   const meta = p.g === "pre"
     ? `${esc(p.tt || "")}${p.link && /^https?:\/\//.test(p.link) ? ` · <a href="${esc(p.link)}" target="_blank" rel="noopener">${t("view")}</a>` : ""}`
-    : p.st ? "" : `<em>${esc(p.j)}</em>, ${esc(p.v)}`;
+    : p.st ? (p.j ? `<em>${esc(p.j)}</em>` : "") : `<em>${esc(p.j)}</em>, ${esc(p.v)}`;
   return `
       <li class="pub" lang="en">
         <span class="num">[${p.n}]</span>
