@@ -136,6 +136,9 @@ h2 {
 h2 small { font-family: var(--mono); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 12px; }
 
 .lede { font-size: clamp(20px, 2.3vw, 24px); line-height: 1.45; margin: 0; max-width: 34em; text-wrap: pretty; }
+.bio { display: grid; gap: 14px; max-width: 40em; }
+.bio p { margin: 0; text-wrap: pretty; }
+.bio p:first-child::first-letter { font-size: 3.1em; float: left; line-height: .9; margin: 4px 8px 0 0; font-weight: 500; color: var(--accent); }
 .lede2 { font-size: 18px; line-height: 1.5; margin: 12px 0 0; max-width: 40em; color: var(--ink-soft); }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
 .tags li {
@@ -282,11 +285,13 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
     </div>
     <nav aria-label="Sections">
       <ul>
+        <li><a href="#bio" data-i18n="nav_bio">Biography</a></li>
         <li><a href="#research" data-i18n="nav_research">Research</a></li>
         <li><a href="#teaching" data-i18n="nav_teaching">Teaching</a></li>
         <li><a href="#supervision" data-i18n="nav_supervision">Supervision</a></li>
         <li><a href="#employment" data-i18n="nav_employment">Employment</a></li>
         <li><a href="#education" data-i18n="nav_education">Education</a></li>
+        <li><a href="#awards" data-i18n="nav_awards">Awards</a></li>
         <li><a href="#publications" data-i18n="nav_publications">Publications</a></li>
         <li><a href="#books" data-i18n="nav_books">Books</a></li>
         <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
@@ -295,6 +300,16 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
   </aside>
 
   <main>
+    <section id="bio">
+      <h2 data-i18n="h_bio">Biography</h2>
+      <div class="bio">
+        <p data-i18n="bio1">I was born on 20 October 1985 in Cai Nhum commune, Vinh Long province, into a farming family. After lower secondary school, I moved to the provincial centre in 1999 to attend high school, where I could study in a better environment. My love of mathematics led me in 2002 to the Mathematics and Information Technology Education program at Can Tho University, with the goal of becoming a mathematics teacher.</p>
+        <p data-i18n="bio2">I then moved to Saigon for the second year of a Master's in Applied Mathematics in the French–Vietnamese Master's program, went to France for my internship, and completed my thesis in August 2008, receiving my degree from the University of Orléans. Encouraged by my advisor, I stayed on for doctoral studies and defended my Ph.D. at the University of Tours in 2012.</p>
+        <p data-i18n="bio3">That same year, an unexpected invitation from Professor Michael Lin brought me to Israel as a postdoctoral researcher. I accepted at once, curious about the country and full of admiration for its people. After a year of new experiences, with some worry about the conflicts in the Middle East, I returned to France in 2013, at the suggestion of my Ph.D. advisor, for a research position in Brest at his former university, on the far western tip of France where it rains through most of the year.</p>
+        <p data-i18n="bio4">After many years of study and research abroad, I decided in 2014 to come home to be closer to my family. Today I am still a mathematics teacher at heart, eager to pass on what I know to younger generations who share the same passion.</p>
+      </div>
+    </section>
+
     <section id="research">
       <h2 data-i18n="h_research">Research interests</h2>
       <p class="lede" data-i18n="lede">I work on limit theorems for stochastic processes: laws of large numbers, central limit theorems and their rates of convergence, with a focus on random walks in random environments, Markov processes and diffusion processes.</p>
@@ -355,6 +370,17 @@ footer .wrap { padding-block: 24px; font-family: var(--sans); font-size: 13px; c
         <li class="row"><div class="when">2007 – 2008</div><div class="what"><h3 data-i18n="msc">M.Sc. in Applied Mathematics</h3><p data-i18n="orleans">University of Orléans, France</p><p class="thesis"><span class="lbl" data-i18n="thesis_msc">Thesis</span><em>The ergodic theorem for additive cocycles of ℤ<sup>d</sup> or ℝ<sup>d</sup>, and its applications</em></p><p class="thesis"><span class="lbl" data-i18n="adv">Advisor</span>Jérôme Depauw</p></div></li>
         <li class="row"><div class="when">2002 – 2006</div><div class="what"><h3 data-i18n="bsc">B.Sc. in Mathematics and Information Technology Education</h3><p data-i18n="ctu_vn">Can Tho University, Vietnam</p><p class="thesis"><span class="lbl" data-i18n="thesis_bsc">Thesis</span><em>Heuristic algorithms and their applications</em></p><p class="thesis"><span class="lbl" data-i18n="adv">Advisor</span><span data-i18n="bao">Truong Quoc Bao</span></p></div></li>
         <li class="row"><div class="when">1999 – 2002</div><div class="what"><h3 data-i18n="hs">High School Student</h3><p data-i18n="nbk">Nguyen Binh Khiem High School for the Gifted, Vinh Long, Vietnam</p></div></li>
+      </ol>
+    </section>
+
+    <section id="awards">
+      <h2 data-i18n="h_awards">Awards</h2>
+      <ol class="rows">
+        <li class="row"><div class="when">2015</div><div class="what"><h3 data-i18n="aw4">Mathematical Research Award</h3><p data-i18n="aw4_d">Vietnam Institute for Advanced Study in Mathematics (VIASM)</p></div></li>
+        <li class="row"><div class="when">2005, 2006</div><div class="what"><h3 data-i18n="aw3">Third Prize in Analysis (twice)</h3><p data-i18n="aw3_d">Vietnam National Mathematics Olympiad for University Students</p></div></li>
+        <li class="row"><div class="when">2003, 2004</div><div class="what"><h3 data-i18n="aw2">Honourable Mention in Analysis (twice)</h3><p data-i18n="aw2_d">Vietnam National Mathematics Olympiad for University Students</p></div></li>
+        <li class="row"><div class="when">2003 – 2006</div><div class="what"><h3 data-i18n="aw5">Tran Dai Nghia Scholarship of Vinh Long Province</h3><p data-i18n="aw5_d">Four consecutive years</p></div></li>
+        <li class="row"><div class="when">2002 – 2006</div><div class="what"><h3 data-i18n="aw1">Academic Merit Scholarship, 8 of 8 semesters</h3><p data-i18n="aw1_d">Undergraduate studies, Can Tho University</p></div></li>
       </ol>
     </section>
 
@@ -445,7 +471,13 @@ const T = {
     uni: "Đại học Cần Thơ",
     addr: "Khoa Toán học<br>Trường Khoa học Tự nhiên<br>Cần Thơ, Việt Nam",
     copy: "Sao chép", copied: "Đã sao chép", selected: "Đã chọn",
-    nav_research: "Nghiên cứu", nav_teaching: "Giảng dạy", nav_supervision: "Hướng dẫn", nav_employment: "Công tác", nav_education: "Học vấn", nav_publications: "Công bố", nav_skills: "Kỹ năng", nav_books: "Sách",
+    nav_bio: "Tiểu sử", nav_research: "Nghiên cứu", nav_teaching: "Giảng dạy", nav_supervision: "Hướng dẫn", nav_employment: "Công tác", nav_education: "Học vấn", nav_publications: "Công bố", nav_awards: "Phần thưởng", nav_skills: "Kỹ năng", nav_books: "Sách",
+    h_bio: "Tiểu sử",
+    bio1: "Tôi sinh ngày 20/10/1985 tại xã Cái Nhum, tỉnh Vĩnh Long, trong một gia đình thuần nông. Học xong cấp hai, năm 1999 tôi lên trung tâm tỉnh học cấp ba để có môi trường học tập tốt hơn. Vì có năng khiếu và đam mê toán học, năm 2002 tôi chọn ngành Sư phạm Toán – Tin học tại Trường Đại học Cần Thơ với mong muốn trở thành giáo viên dạy toán.",
+    bio2: "Sau đó, tôi lên Sài Gòn học năm thứ hai (Master 2) ngành Toán ứng dụng của chương trình đào tạo thạc sĩ Pháp – Việt, rồi sang Pháp thực tập, hoàn thành luận văn vào tháng 8/2008 và được Đại học Orléans cấp bằng. Được thầy hướng dẫn động viên, tôi tiếp tục học lên và hoàn thành luận án tiến sĩ tại Đại học Tours năm 2012.",
+    bio3: "Cũng trong năm đó, tôi bất ngờ nhận được thư mời của GS. Michael Lin sang Israel làm nghiên cứu. Tôi nhận lời ngay, vì tò mò về đất nước Do Thái và ngưỡng mộ con người nơi đây. Sau một năm với nhiều điều mới mẻ, xen lẫn chút lo âu về chiến sự Trung Đông, năm 2013 tôi trở lại Pháp làm nghiên cứu theo gợi ý của thầy hướng dẫn tiến sĩ, tại Đại học Brest, ngôi trường cũ của thầy, nằm ở cực tây nước Pháp và mưa gần như quanh năm.",
+    bio4: "Sau một thời gian dài học tập và nghiên cứu ở nước ngoài, năm 2014 tôi quyết định trở về để được gần gia đình hơn. Hiện nay tôi vẫn là một giáo viên dạy toán đầy nhiệt huyết, mong muốn truyền đạt và chia sẻ kiến thức cho những lớp đàn em có cùng niềm đam mê.",
+    h_awards: "Phần thưởng", aw4: "Giải thưởng công trình nghiên cứu toán học", aw4_d: "Viện Nghiên cứu cao cấp về Toán (VIASM)", aw3: "Hai giải Ba môn Giải tích", aw3_d: "Kỳ thi Olympic Toán học sinh viên toàn quốc", aw2: "Hai giải Khuyến khích môn Giải tích", aw2_d: "Kỳ thi Olympic Toán học sinh viên toàn quốc", aw5: "Học bổng Trần Đại Nghĩa tỉnh Vĩnh Long", aw5_d: "Bốn năm liên tục", aw1: "Học bổng khuyến khích học tập 8/8 học kỳ", aw1_d: "Bậc đại học, Trường Đại học Cần Thơ",
     h_research: "Hướng nghiên cứu",
     lede: "Tôi nghiên cứu các định lý giới hạn cho quá trình ngẫu nhiên: luật số lớn, định lý giới hạn trung tâm và tốc độ hội tụ, tập trung vào bước ngẫu nhiên trong môi trường ngẫu nhiên, quá trình Markov và quá trình khuếch tán.",
     lede2: "Bên cạnh đó, tôi cũng nghiên cứu thống kê, giải tích số và mô phỏng các mô hình ngẫu nhiên, cùng với máy học.",
